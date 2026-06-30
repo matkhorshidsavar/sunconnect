@@ -1,7 +1,7 @@
 # Agent guide
 
 App: **sunconnect** at https://sunconnect.vibekit.bot
-Repo: template/blank | Port: 4111
+Repo: matkhorshidsavar/sunconnect | Port: 4111
 
 ## NEVER (these break the product)
 - **NEVER point the user at localhost / `npm start` / `node server.js`** — only **https://sunconnect.vibekit.bot**. They have no terminal (phone or browser).
